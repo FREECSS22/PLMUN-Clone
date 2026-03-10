@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLMUN Guest Home</title>
+    <link rel="stylesheet" href="../assets/css/guest-home.css">
+    <link rel="shortcut icon" href="../assets/images/logo.png" type="image/x-icon">
+</head>
+<body data-requires-role="guest">
+    <header>
+        <nav class="navbar" aria-label="Guest navigation">
+            <a href="home.html" class="brand" aria-label="PLMUN Guest Home">
+                <img src="../assets/images/plmun-logo.png" alt="PLMUN logo" height="54">
+            </a>
+            <input type="checkbox" id="menu-toggle" aria-label="Toggle navigation">
+            <label for="menu-toggle" class="menu-label">Menu</label>
+            <div class="menu">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="../student/FAQ.html">FAQ</a></li>
+                    <li><a href="../index.html" class="nav-btn logout-link" data-action="logout">Log Out</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="home" class="hero">
+            <div class="hero-inner">
+                <p class="kicker">Guest Portal</p>
+                <h1>Explore PLMUN Before You Enroll</h1>
+                <p class="hero-copy">View departments, check core information, and prepare your next steps as a future student.</p>
+                <div class="hero-actions">
+                    <a href="#courses" class="btn btn-primary">Browse Departments</a>
+                    <a href="../index.html" class="btn btn-secondary">Login / Register</a>
+                </div>
+                <div class="hero-stats" aria-label="Quick highlights">
+                    <article><h2>8</h2><p>Departments</p></article>
+                    <article><h2>Public</h2><p>Program Info</p></article>
+                    <article><h2>Direct</h2><p>Portal Access</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="section courses">
+            <div class="section-head">
+                <h2>Departments</h2>
+                <p>Select a department to view details, dean information, and offered programs.</p>
+            </div>
+            <ul class="course-grid">
+                <li><a href="../student/department/citcs.html"><img src="../assets/images/citcs logo.png" alt="CITCS logo"><span>CITCS</span></a></li>
+                <li><a href="../student/department/cas.html"><img src="../assets/images/cas-logo.png" alt="CAS logo"><span>CAS</span></a></li>
+                <li><a href="../student/department/cba.html"><img src="../assets/images/cba-logo.png" alt="CBA logo"><span>CBA</span></a></li>
+                <li><a href="../student/department/ccj.html"><img src="../assets/images/ccj-logo.png" alt="CCJ logo"><span>CCJ</span></a></li>
+                <li><a href="../student/department/cte.html"><img src="../assets/images/cte-logo.png" alt="CTE logo"><span>CTE</span></a></li>
+                <li><a href="../student/department/gs.html"><img src="../assets/images/gs-logo.png" alt="GS logo"><span>GS</span></a></li>
+                <li><a href="../student/department/ippg.html"><img src="../assets/images/ippg.png" alt="IPPG logo"><span>IPPG</span></a></li>
+                <li><a href="../student/department/cm.html"><img src="../assets/images/CM.png" alt="CM logo"><span>CM</span></a></li>
+            </ul>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="section-head">
+                <h2>Why PLMUN</h2>
+                <p>A local university focused on accessible and relevant education for the Muntinlupa community and beyond.</p>
+            </div>
+            <div class="about-grid">
+                <article>
+                    <h3>Quality and Access</h3>
+                    <p>PLMUN offers affordable education and responsive programs aligned with local and global needs.</p>
+                </article>
+                <article>
+                    <h3>Career Readiness</h3>
+                    <p>Programs are structured to develop practical skills, professional ethics, and real-world readiness.</p>
+                </article>
+                <article>
+                    <h3>Community Impact</h3>
+                    <p>Students are trained to be socially responsible graduates who contribute to community development.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section steps" aria-label="Guest quick steps">
+            <div class="section-head">
+                <h2>Start As Guest</h2>
+            </div>
+            <ol class="step-grid">
+                <li><h3>1. Explore</h3><p>Review departments and identify your preferred program.</p></li>
+                <li><h3>2. Prepare</h3><p>Check requirements and official announcements through PLMUN channels.</p></li>
+                <li><h3>3. Continue</h3><p>Create an account or log in to access more portal features.</p></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <div>
+                <h2>Quick Links</h2>
+                <a href="../student/FAQ.html">FAQ</a>
+                <a href="../student/terms_condition.html">Terms & Conditions</a>
+                <a href="../student/privacypolicy.html">Privacy Policy</a>
+            </div>
+            <div>
+                <h2>Contact</h2>
+                <a href="mailto:plmuncomm@plmun.edu.ph">plmuncomm@plmun.edu.ph</a>
+                <a href="tel:+63288933368">(+63) 2-8893-3368 local 250</a>
+                <a href="https://web.facebook.com/plmunofficial" target="_blank" rel="noopener noreferrer">PLMUN Official</a>
+            </div>
+            <div>
+                <h2>Portal</h2>
+                <a href="https://plmun.info/student-portal/system/main/" target="_blank" rel="noopener noreferrer">Student Portal</a>
+                <a href="../index.html">Login / Register</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Copyright 2023 BSIT - 1A PLMUN. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="../assets/js/auth-session.js"></script>
+</body>
+</html>
+
+
+

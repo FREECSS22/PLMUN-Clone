@@ -1,0 +1,152 @@
+/* Importing the Google font 'Poppins' with various weights */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* Setting custom CSS variables for colors */
+:root {
+    --yellow--:#fdb347;
+    --green--: #0b441a;
+    --black--: #000000;
+    --white--: #ffffff;
+}
+
+/* Setting default styles for all elements */
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+    scroll-behavior: smooth;
+    padding: 0;
+    margin: 0;
+}
+
+/* Styling the header element */
+header {
+    position: sticky;
+    top: 0;
+    background-color: var(--green--);
+    border-bottom: var(--yellow--) 4px solid;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+/* This sets the background image of the entire webpage using a linear gradient. */
+body {
+    background-image: linear-gradient(62deg, #3a3d40 0%, #181719 100%);
+}
+
+/* This selects all h1 elements inside a container class and centers their text while setting their color to white. */
+.container h1 {
+    color: var(--white--);
+    text-align: center;
+}
+
+/* This selects all list items inside an ordered list that is inside a container class and centers their text while setting their color to white. */
+.container ol li {
+    color: var(--white--);
+    text-align: center;
+}
+
+/* This adds left padding to all ordered lists inside a container class. */
+ol {
+    padding-left: 30px;
+}
+
+/* This styles the container class, which has a semi-transparent background, is centered on the page, and has some padding. */
+.container {
+    background-color: rgba(245, 245, 245, 0.116); 
+    width: 90%;
+    text-align: center;
+    display: block;
+    margin: 40px auto 40px auto;
+}
+
+/* Styling for the Footer section */
+.footer {
+    padding: 20px;
+    background-color: var(--green--);
+    border-top: 4px solid var(--yellow--);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+/* Styling for the elements within the Footer section */
+.footer > div {
+    color: var(--white--);
+    font-size: smaller;
+}
+
+/* Styling for the Objective section */
+.objective > ul{
+    list-style-type: none;
+}
+
+/* Styling for the Accreditation section */
+.accreditation > img {
+    height: 75px;
+    margin: 10px;
+}
+
+/* Styling for the Contact Us section */
+.contactus > a {
+    color: var(--white--);
+    position: relative;
+}
+
+.containerone {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    background-color: var(--yellow--);
+    padding: 2px;
+    text-align: center;
+}
+
+.TC a, .PP a {
+    color: var(--black--);
+    margin: 10px 0px;
+}
+
+/* Styling for the Copyright section */
+.copyright {
+    padding: 5px;
+    font-size: 10px;
+}
+
+/* This media query targets screens with a maximum width of 700 pixels.
+It changes the flex-direction property to column for the navigation bar, .vmc class, and container class,
+so they stack vertically instead of horizontally. */
+@media screen and (max-width: 700px) {
+    nav a {
+        flex-direction: column;
+    }
+}
+
+/* This media query targets screens with a maximum width of 28.75em.
+It changes the flex-direction property to column for the .footer class and aligns the text to the center. */
+@media (max-width: 28.75em) {
+    .footer > div{
+    flex-direction: column;
+    text-align: center;
+    }
+}
+
+/* These styles target the appearance of the scrollbar */
+/* width */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+    background: #888;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

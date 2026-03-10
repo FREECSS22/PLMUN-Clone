@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/loginform.css">
+    <script src="https://kit.fontawesome.com/263d6b931c.js" crossorigin="anonymous"></script>
+    <title>PLMUN CLONE</title>
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/x-icon">
+</head>
+<body data-auth-root="true">
+    <main class="auth-page">
+        <section class="auth-card" aria-label="Authentication form">
+            <p class="auth-kicker">PLMUN Portal</p>
+            <h1>Welcome back</h1>
+            <p class="auth-subtitle">Sign in to continue, or create an account in under a minute.</p>
+
+            <div class="auth-tabs" role="tablist" aria-label="Authentication tabs">
+                <button type="button" class="auth-tab is-active" id="tab-login" data-target="panel-login" role="tab" aria-controls="panel-login" aria-selected="true">Login</button>
+                <button type="button" class="auth-tab" id="tab-register" data-target="panel-register" role="tab" aria-controls="panel-register" aria-selected="false">Register</button>
+            </div>
+
+            <div id="panel-login" class="auth-panel is-active" role="tabpanel" aria-labelledby="tab-login">
+                <form action="#" method="post" id="login-form" novalidate>
+                    <div class="field-group">
+                        <label for="login-email">Email</label>
+                        <input id="login-email" type="email" name="email" required placeholder="name@example.com">
+                        <p class="field-help">Use the email linked to your account.</p>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="login-password">Password</label>
+                        <div class="password-wrap">
+                            <input id="login-password" type="password" name="password" required minlength="8" placeholder="Enter password">
+                            <button type="button" class="password-toggle" data-target="login-password" aria-label="Show password">
+                                <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <p class="field-help">At least 8 characters.</p>
+                    </div>
+
+                    <button type="submit" class="form-btn">Log in</button>
+                    <p class="auth-note">Your session is encrypted and protected.</p>
+                </form>
+            </div>
+
+            <div id="panel-register" class="auth-panel" role="tabpanel" aria-labelledby="tab-register" hidden>
+                <form action="controller/registration.php" method="post" id="register-form" novalidate>
+                    <div class="field-group">
+                        <label for="register-fullname">Full name</label>
+                        <input id="register-fullname" type="text" name="fullname" required placeholder="Juan Dela Cruz">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="register-email">Email</label>
+                        <input id="register-email" type="email" name="email" required placeholder="name@example.com">
+                    </div>
+
+                    <div class="field-group">
+                        <label for="register-phone">Cellphone number</label>
+                        <input id="register-phone" type="tel" name="cpnum" required pattern="[0-9]{10,13}" placeholder="09123456789">
+                        <p class="field-help">Enter 10 to 13 digits.</p>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="register-password">Password</label>
+                        <div class="password-wrap">
+                            <input id="register-password" type="password" name="password" required minlength="8" placeholder="Create password">
+                            <button type="button" class="password-toggle" data-target="register-password" aria-label="Show password">
+                                <i class="fa-regular fa-eye" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <p class="field-help">Use letters, numbers, and symbols for better security.</p>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="register-role">Account type</label>
+                        <select id="register-role" name="user_type">
+                            <option value="guest">Guest</option>
+                            <option value="student">Student</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="form-btn">Create account</button>
+                    <p class="auth-note">No spam. Your contact details stay private.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="assets/js/auth-session.js"></script>
+    <script src="assets/js/login-register.js"></script>
+</body>
+</html>
+
+

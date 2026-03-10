@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../assets/css/department.css">
+    <script src="https://kit.fontawesome.com/263d6b931c.js" crossorigin="anonymous"></script>
+    <title>CTE</title>
+    <link rel="shortcut icon" href="../../assets/images/logo.png" type="image/x-icon">
+</head>
+<body data-requires-role="student">
+    <!-- Header section containing the logo and navigation bar -->
+    <header>
+        <nav class="navbar">
+            <a href="../home.html">
+                <img src="../../assets/images/plmun-logo.png" alt="" height="70px">
+            </a>
+
+            <!-- Checkbox used to toggle the navigation menu on and off -->
+            <input type="checkbox" id="toggler">
+            <label for="toggler">
+                <i class="fas fa-bars fa-xl"></i>
+            </label>
+
+            <!-- Navigation menu containing links to various pages -->
+            <div class="menu">
+                <ul class="list">
+                    <li>
+                        <a href="../home.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#courses">Courses</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#aboutus">About Us</a>
+                    </li>
+                    <li>
+                        <a href="../FAQ.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a href="https://plmun.info/student-portal/system/main/" target="_blank" rel="noopener noreferrer">Student Portal</a>
+                    </li>
+                    <li>
+                        <a href="../../index.html" class="logout-link" data-action="logout">Log Out</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section containing information about the college -->
+    <section id="home" class="one">
+        <div class="bg">
+            <img src="../../assets/images/cte-logo.png" alt="logo" height="150px">
+            <h1>College of Teacher Education</h1>
+            <h2>CTE</h2>
+            <button type="button" class="follow-btn" onclick="webCTE()">Follow Us</button>
+        </div>
+    </section>
+
+    <!-- Section containing details about the college's vision, mission, and offered courses -->
+    <section class="bgone">
+        <div id="info">
+            <h2 class="title">Information</h2>
+        </div>
+
+        <!-- Div containing information about the dean, vision, and mission -->
+        <div class="dvm">
+            <div class="dean">
+                <img src="../../assets/images/cte-dean.jpg" alt="Dean of CTE wearing a professional toga" height="500px">
+                <h2>Dean Name To Be Announced</h2>
+                <h3>Dean</h3>
+                <h4>College of Teacher Education</h4>
+            </div>
+            <div class="vision-mission">
+                <h3>Vision</h3>
+                <p>
+                    The College of Teacher Education envisions itself as one of the Centers of Excellence in teacher education in the country, with the task of transforming and establishing professional growth process among future teachers with marked intensions of achieving quality performance.
+                </p>
+                <br>
+                <h3>Mission</h3>
+                <p>
+                    The College of Teacher Education shall…
+                </p>
+                <br>
+                <ul>
+                    <li>Provide a dynamic and relevant education through the use of appropriate instructional strategies;</li>
+                    <li>Initiate a training program for learners that will produce quality education; and</li>
+                    <li>Nurture the teaching–learning process for an enhanced output of the teacher’s craft and for a remarkable projection of the learner’s acquisition of knowledge and skills.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Div containing information about the offered courses -->
+        <div id="offer">
+            <h2 class="title">Offered Course</h2>
+        </div>
+
+        <!-- Divs containing information about each offered course -->
+        <div class="course">
+            <div class="elementary">
+                <h2>Bachelor of Elementary <br> Education</h2>
+                <hr>
+                <p>
+                    The Bachelor in Elementary Education (BEED) program is structured to meet the needs of professional teachers for preschools, elementary schools and special education programs in the Philippines. It aims to develop professional teachers who are either (a) generalists who can teach across the different learning areas in grade school, (b) special education teachers, or (c) preschool teachers.
+                </p>
+                <br>
+                <ul>
+                    <li>General Elementary Education (GEED)</li>
+                    <li>Early Childhood Education (ECED)</li>
+                    <li>Special Education (SPED)</li>
+                </ul>
+            </div>
+            <div class="secondary">
+                <h2>Bachelor of Science in Secondary Education</h2>
+                <hr>
+                <p>
+                    The Bachelor in Secondary Education (BSED) program is structured to develop professional secondary school teachers who can teach in any one of the different learning areas in the high school, i.e. English, Filipino, Mathematics, Natural Science, Social Studies, Music, Arts, Health and Physical Education.
+                </p>
+                <br>
+                <ul>
+                    <li>Major in Biological Science</li>
+                    <li>Major in English</li>
+                    <li>Major in Filipino</li>
+                    <li>Major in Mathematics</li>
+                    <li>Major in MAPEH (Music, Arts, Physical Education and Health)</li>
+                    <li>Major in Social Science</li>
+                </ul>
+            </div>
+            <div class="certificate">
+                <h2>Teacher Education Certificate/Diploma Programs</h2>
+                <hr>
+                <br>
+                <ul>
+                    <li>Certificate/Diploma in Teaching Program</li>
+                    <li>Certificate/Diploma in Elementary Education</li>
+                    <li>Certificate/Diploma in Early Childhood Education</li>
+                    <li>Certificate/Diploma in Special Education</li>
+                    <li>Certificate/Diploma in English Language Education</li>
+                    <li>Certificate/Diploma in Mathematics Education</li>
+                    <li>Certificate/Diploma in Science Education</li>
+                    <li>Certificate/Diploma in Social Science Education</li>
+                    <li>Certificate/Diploma in Music Education</li>
+                    <li>Certificate/Diploma in Health Education</li>
+                    <li>Certificate/Diploma in Physical Education</li>
+                    <p>To be offered soon...</p>
+                    <li>Certificate/Diploma in Junior High School Teaching</li>
+                    <li>Certificate/Diploma in Senior High School Teaching</li>
+                    <p>*Certificate – 18 units / Diploma – 36 units</p>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- This is the footer section of the HTML file -->
+    <footer>
+
+        <!-- Objective Section -->
+        <div class="footer">
+            <div class="objective">
+                <h2>Objectives</h2>
+                <hr>
+                <ul>
+                    <li>To contribute a dynamic and harmonious relationship to the global community.</li><br>
+                    <li>To effectively provide the job market with ethical professionals.</li><br>
+                    <li>To pursue research activities supportive of the stakeholders's needs and community development.</li><br>
+                    <li>To guarantee an equitable access to learning adaptive to the demands of industry.</li><br>
+                </ul>
+            </div>
+
+            <!-- Accreditation Section -->
+            <div class="accreditation">
+                <h2>Accreditation</h2>
+                <hr>
+                <img src="../../assets/images/alcucoa.png" alt="">
+                <img src="../../assets/images/iso.png" alt="">
+                <img src="../../assets/images/unifast.png" alt="">
+                <img src="../../assets/images/ched.png" alt="">
+            </div>
+
+            <!-- Contact Us Section -->
+            <div class="contactus">
+                <h2>Contact Us</h2>
+                <hr>
+                <p>Do you have a question, comment or news tip to pass along to University? You may email or contact us from any details below.</p>
+                <br>
+                <a href="https://web.facebook.com/plmunofficial" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook"></i>
+                    &nbsp;Pamantasan ng Lungsod ng Muntinlupa
+                </a>
+                <br>
+                <br>
+                <a href="mailto:plmuncomm@plmun.edu.ph">
+                    <i class="fas fa-envelope"></i>
+                    &nbsp;plmuncomm@plmun.edu.ph
+                </a>
+                <br>
+                <br>
+                <a href="tel:+63288933368">
+                    <i class="fas fa-phone"></i>
+                    &nbsp;(+63) 2-8893-3368 local 250
+                </a>
+                <br>
+                <br>
+                <a href="http://www.plmun.edu.ph/" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-globe"></i>
+                    &nbsp;plmun.edu.ph
+                </a>
+            </div>
+        </div>
+
+        <!-- Copyright sections with two links for terms & condition and privacy policy -->
+        <div class="containerone">
+
+            <!-- Terms & condition -->
+            <div class="TC">
+                <a href="../terms_condition.html">
+                    <p>Terms & Conditions</p>
+                </a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="copyright">
+                <p>
+                    <i class="fas fa-copyright"></i>
+                    &nbsp;Copyright 2023 BSIT - 1A PLMUN. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Privacy Policy -->
+            <div class="PP">
+                <a href="../privacypolicy.html">
+                    <p>Privacy Policy</p>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/js/auth-session.js"></script>
+    <script src="../../assets/js/dept-web.js"></script>
+    <script src="../../assets/js/department-ui.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

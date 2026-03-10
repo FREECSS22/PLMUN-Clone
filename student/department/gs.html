@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../assets/css/department.css">
+    <script src="https://kit.fontawesome.com/263d6b931c.js" crossorigin="anonymous"></script>
+    <title>GS</title>
+    <link rel="shortcut icon" href="../../assets/images/logo.png" type="image/x-icon">
+</head>
+<body data-requires-role="student">
+    <!-- Header section containing the logo and navigation bar -->
+    <header>
+        <nav class="navbar">
+            <a href="../home.html">
+                <img src="../../assets/images/plmun-logo.png" alt="" height="70px">
+            </a>
+
+            <!-- Checkbox used to toggle the navigation menu on and off -->
+            <input type="checkbox" id="toggler">
+            <label for="toggler">
+                <i class="fas fa-bars fa-xl"></i>
+            </label>
+
+            <!-- Navigation menu containing links to various pages -->
+            <div class="menu">
+                <ul class="list">
+                    <li>
+                        <a href="../home.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#courses">Courses</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#aboutus">About Us</a>
+                    </li>
+                    <li>
+                        <a href="../FAQ.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a href="https://plmun.info/student-portal/system/main/" target="_blank" rel="noopener noreferrer">Student Portal</a>
+                    </li>
+                    <li>
+                        <a href="../../index.html" class="logout-link" data-action="logout">Log Out</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section containing information about the college -->
+    <section id="home" class="one">
+        <div class="bg">
+            <img src="../../assets/images/gs-logo.png" alt="logo" height="150px">
+            <h1>Graduate Studies</h1>
+            <h2>GS</h2>
+            <button type="button" class="follow-btn" onclick="webGS()">Follow Us</button>
+        </div>
+    </section>
+
+    <!-- Section containing details about the college's vision, mission, and offered courses -->
+    <section class="bgone">
+        <div id="info">
+            <h2 class="title">Information</h2>
+        </div>
+
+        <!-- Div containing information about the dean, vision, and mission -->
+        <div class="dvm">
+            <div class="dean">
+                <img src="../../assets/images/gs-dean.jpg" alt="Dean of GS sitting in chair" height="500px">
+                <h2>Dr. Remedios R. Cunanan</h2>
+                <h3>Dean</h3>
+                <h4>College of Graduate Studies</h4>
+            </div>
+            <div class="vision-mission">
+                <h3>Vision</h3>
+                <p>
+                    The PLMun Graduate School believes that Education is an instrument of change through leadership development toward the development of people in their respective communities. Likewise, it adheres to the University Commitment for quality professional training with premium value for total human development.
+                </p>
+                <br>
+                <h3>Mission</h3>
+                <p>
+                    The PLMun Graduate School is committed to total human development and people empowerment to:
+                </p>
+                <br>
+                <ol>
+                    <li>Manifest strong intellectual competence and moral integrity</li>
+                    <li>Gain advance knowledge through critical and creative thinking in research and innovative programs in school offices and community</li>
+                    <li>Commit to professionalism and authentic human development for nation building.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Div containing information about the offered courses -->
+        <div id="offer">
+            <h2 class="title">Offered Course</h2>
+        </div>
+
+        <!-- Divs containing information about each offered course -->
+        <div class="course">
+            <div class="MBA">
+                <h2>Master in Business Administration</h2>
+                <hr>
+                <p>A master of business administration (MBA) is a graduate degree that provides theoretical and practical training for business or investment management. An MBA is designed to help graduates gain a better understanding of general business management functions.</p>
+            </div>
+            <div class="MIT">
+                <h2>Master in Information Technology</h2>
+                <hr>
+                <p>A Master of Science in Information Technology (abbreviated M.Sc.IT, MScIT or MSIT) is a master's degree in the field of information technology awarded by universities in many countries or a person holding such a degree.</p>
+            </div>
+            <div class="MAE">
+                <h2>Master of Arts in Education, Major in Educational Management</h2>
+                <hr>
+                <p>The program curriculum includes education finance, school laws, the educational manager's role, community relations and supervisions of school personnel. A comprehensive internship is included in the program sequences dependent upon the college and apprenticeship regulations.</p>
+            </div>
+        </div>
+        <div class="course">
+            <div class="MSCA">
+                <h2>Master of Security and Correctional Administration</h2>
+                <hr>
+                <p>The Master of Security and Correctional Administration (MSCA) is a specialized graduate degree program focused on the study of security management, correctional administration, and criminal justice. The program aims to provide students with advanced knowledge and skills necessary for effective leadership and management within the field of security and corrections.</p>
+            </div>
+            <div class="MAE">
+                <h2>Master of Arts in Education, Major in Guidance and Counseling Mas of Science in Criminology</h2>
+                <hr>
+                <p>The Master of Arts (MA) in Education, major in Guidance and Counseling, and the Master of Science (MS) in Criminology are two distinct graduate degree programs that focus on different aspects of education and criminology, respectively.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- This is the footer section of the HTML file -->
+    <footer>
+
+        <!-- Objective Section -->
+        <div class="footer">
+            <div class="objective">
+                <h2>Objectives</h2>
+                <hr>
+                <ul>
+                    <li>To contribute a dynamic and harmonious relationship to the global community.</li><br>
+                    <li>To effectively provide the job market with ethical professionals.</li><br>
+                    <li>To pursue research activities supportive of the stakeholders's needs and community development.</li><br>
+                    <li>To guarantee an equitable access to learning adaptive to the demands of industry.</li><br>
+                </ul>
+            </div>
+
+            <!-- Accreditation Section -->
+            <div class="accreditation">
+                <h2>Accreditation</h2>
+                <hr>
+                <img src="../../assets/images/alcucoa.png" alt="">
+                <img src="../../assets/images/iso.png" alt="">
+                <img src="../../assets/images/unifast.png" alt="">
+                <img src="../../assets/images/ched.png" alt="">
+            </div>
+
+            <!-- Contact Us Section -->
+            <div class="contactus">
+                <h2>Contact Us</h2>
+                <hr>
+                <p>Do you have a question, comment or news tip to pass along to University? You may email or contact us from any details below.</p>
+                <br>
+                <a href="https://web.facebook.com/plmunofficial" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-facebook"></i>
+                    &nbsp;Pamantasan ng Lungsod ng Muntinlupa
+                </a>
+                <br>
+                <br>
+                <a href="mailto:plmuncomm@plmun.edu.ph">
+                    <i class="fas fa-envelope"></i>
+                    &nbsp;plmuncomm@plmun.edu.ph
+                </a>
+                <br>
+                <br>
+                <a href="tel:+63288933368">
+                    <i class="fas fa-phone"></i>
+                    &nbsp;(+63) 2-8893-3368 local 250
+                </a>
+                <br>
+                <br>
+                <a href="http://www.plmun.edu.ph/" target="_blank" rel="noopener noreferrer">
+                    <i class="fas fa-globe"></i>
+                    &nbsp;plmun.edu.ph
+                </a>
+            </div>
+        </div>
+
+        <!-- Copyright sections with two links for terms & condition and privacy policy -->
+        <div class="containerone">
+
+            <!-- Terms & condition -->
+            <div class="TC">
+                <a href="../terms_condition.html">
+                    <p>Terms & Conditions</p>
+                </a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="copyright">
+                <p>
+                    <i class="fas fa-copyright"></i>
+                    &nbsp;Copyright 2023 BSIT - 1A PLMUN. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Privacy Policy -->
+            <div class="PP">
+                <a href="../privacypolicy.html">
+                    <p>Privacy Policy</p>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/js/auth-session.js"></script>
+    <script src="../../assets/js/dept-web.js"></script>
+    <script src="../../assets/js/department-ui.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

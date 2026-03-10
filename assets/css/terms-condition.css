@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --yellow--: #fdb347;
+    --green--: #0b441a;
+    --black--: #000000;
+    --white--: #ffffff;
+    --surface--: #f8f8f8;
+    --muted--: #d8d8d8;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: linear-gradient(62deg, #3a3d40 0%, #181719 100%);
+    color: var(--white--);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: underline;
+}
+
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 10px;
+    background: var(--yellow--);
+    color: var(--black--);
+    padding: 8px 12px;
+    border-radius: 4px;
+    z-index: 200;
+}
+
+.skip-link:focus {
+    top: 10px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: var(--green--);
+    border-bottom: var(--yellow--) 4px solid;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 16px;
+}
+
+.logo-link {
+    display: inline-flex;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.nav-links a {
+    color: var(--white--);
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    font-size: 0.94rem;
+}
+
+.nav-links a:hover,
+.nav-links a:active {
+    color: var(--yellow--);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: rgba(248, 248, 248, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    padding: 28px 24px;
+}
+
+.container h1 {
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.terms-intro {
+    text-align: center;
+    color: #ececec;
+    margin-bottom: 18px;
+}
+
+.container ol {
+    max-width: 760px;
+    margin: 0 auto;
+    padding-left: 24px;
+}
+
+.container li {
+    color: var(--white--);
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.back-link-wrap {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-link {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--yellow--);
+    color: var(--black--);
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.footer {
+    padding: 20px;
+    background-color: var(--green--);
+    border-top: 4px solid var(--yellow--);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.footer > div {
+    color: var(--white--);
+    font-size: 0.88rem;
+}
+
+.objective > ul {
+    list-style-type: disc;
+    padding-left: 18px;
+}
+
+.objective li {
+    margin: 8px 0;
+}
+
+.accreditation > img {
+    height: 65px;
+    margin: 10px;
+}
+
+.contactus > a {
+    color: var(--white--);
+    display: block;
+    margin-top: 10px;
+}
+
+.containerone {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    background-color: var(--yellow--);
+    padding: 4px;
+    text-align: center;
+}
+
+.TC a,
+.PP a {
+    color: var(--black--);
+    text-decoration: none;
+    margin: 10px 0;
+}
+
+.copyright {
+    padding: 8px;
+    color: var(--black--);
+    font-size: 0.78rem;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--yellow--);
+    outline-offset: 2px;
+}
+
+@media screen and (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .container {
+        margin: 24px 14px;
+        padding: 22px 16px;
+    }
+}
+
+@media (max-width: 28.75em) {
+    .footer > div {
+        text-align: center;
+    }
+
+    .accreditation > img {
+        height: 56px;
+    }
+
+    .containerone {
+        grid-template-columns: 1fr;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}

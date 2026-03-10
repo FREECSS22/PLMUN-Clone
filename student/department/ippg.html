@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../../assets/css/department.css">
+    <script src="https://kit.fontawesome.com/263d6b931c.js" crossorigin="anonymous"></script>
+    <title>IPPG</title>
+    <link rel="shortcut icon" href="../../assets/images/logo.png" type="image/x-icon">
+</head>
+<body data-requires-role="student">
+    <!-- Header section containing the logo and navigation bar -->
+    <header>
+        <nav class="navbar">
+            <a href="../home.html">
+                <img src="../../assets/images/plmun-logo.png" alt="" height="70px">
+            </a>
+
+            <!-- Checkbox used to toggle the navigation menu on and off -->
+            <input type="checkbox" id="toggler">
+            <label for="toggler">
+                <i class="fas fa-bars fa-xl"></i>
+            </label>
+
+            <!-- Navigation menu containing links to various pages -->
+            <div class="menu">
+                <ul class="list">
+                    <li>
+                        <a href="../home.html">Home</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#courses">Courses</a>
+                    </li>
+                    <li>
+                        <a href="../home.html#aboutus">About Us</a>
+                    </li>
+                    <li>
+                        <a href="../FAQ.html">FAQ</a>
+                    </li>
+                    <li>
+                        <a href="https://plmun.info/student-portal/system/main/" target="_blank" rel="noopener noreferrer">Student Portal</a>
+                    </li>
+                    <li>
+                        <a href="../../index.html" class="logout-link" data-action="logout">Log Out</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Section containing information about the college -->
+    <section id="home" class="one">
+        <div class="bg">
+            <img src="../../assets/images/ippg.png" alt="logo" height="150px">
+            <h1>Institute of Public Policy and Governance</h1>
+            <h2>IPPG</h2>
+            <button type="button" class="follow-btn" onclick="webIPPG()">Follow Us</button>
+        </div>
+    </section>
+
+    <!-- Section containing details about the college's vision, mission, and offered courses -->
+    <section class="bgone">
+        <div id="info">
+            <h2 class="title">Information</h2>
+        </div>
+
+        <!-- Div containing information about the dean, vision, and mission -->
+        <div class="dvm">
+            <div class="dean">
+                <img src="../../assets/images/ippg-dean.jpg" alt="Dean of IPPG sitting in chair" height="500px">
+                <h2>DR. DAN JEFFERSON B. LOPEZ, LPT</h2>
+                <h3>Dean</h3>
+                <h4>Institute of Public Policy and Governance</h4>
+            </div>
+            <div class="vision-mission">
+                <h3>Vision</h3>
+                <p>
+                    An academic institute of public policy and governance exceptionally providing and modeling quality innovative and transnational higher education for both future leaders and practitioners across all sectors towards societal development.
+                </p>
+                <br>
+                <h3>Mission</h3>
+                <br>
+                <ol>
+                    <li>To provide quality public policy and governance higher education, trainings, and development locally and globally.</li>
+                    <li>To guide practitioners in their professional development and enhance their potentials by academic supplementation through flexible outcomes-based higher education and consortium programs.</li>
+                    <li>To participate in local and global governance through academic contribution such as instruction, research, and extension in the field public policy and governance.</li>
+                </ol>
+            </div>
+        </div>
+
+        <!-- Div containing information about the offered courses -->
+        <div id="offer">
+            <h2 class="title">ACADEMIC PROGRAMS</h2>
+        </div>
+
+        <!-- Divs containing information about each offered course -->
+        <div class="course">
+            <div class="BAPOL">
+                <h2>Bachelor of Arts in Political Science</h2>
+                <hr>
+                <p>
+                    The Bachelor of Arts in Political Science (BAPOL) provides its students with a rigorous training in the concepts, frameworks and methods in the study of political phenomena. The program allows students to specialize in the major sub-fields of political science, namely, Philippine politics, political theory and methodology, public management, comparative politics and international relations. It also orients its students towards practice in the field of political science through a service learning program, an internship program and other programs that complement the strong liberal arts education that PLMun provides. The program allows students to specialize in local politics and governance in the context of globalization.
+                </p>
+            </div>
+            <div class="attributes">
+                <h2>GRADUATE <br> ATTRIBUTES</h2>
+                <hr>
+                <ol>
+                    <li>A well-trained professional in the field of political science competitive in both local and global setting.</li>
+                    <li>A well-developed scholar providing analytical presentations in the discipline helpful to the educational aspect of society.</li>
+                    <li>Able to provide necessary interventions to bring solutions to contemporary political problems of our society.</li>
+                </ol>
+            </div>
+            <div class="plo">
+                <h2>PROGRAM LEARNING OUTCOMES</h2>
+                <hr>
+                <p>
+                    Graduates should be able to:
+                </p>
+                <ol>
+                    <li>Compare, contrast and classify the major concepts in the discipline.</li>
+                    <li>Recognize and define the distinctiveness of the discipline, its subfields, theories, and methods.</li>
+                    <li>Design and execute research inquiries using appropriate quantitative and qualitative methods guided by theories or conceptual frameworks.</li>
+                    <li>Demonstrate written, visual and oral presentation skills to produce or present analytical reports.</li>
+                    <li>Critique, judge, and respond to current issues and problems based on a substantive understanding of the historical and contemporary developments in the national and global concepts.</li>
+                    <li>Develop a predisposition towards critical political involvement and practice in various forms and levels.</li>
+                </ol>
+            </div>
+            <div class="program">
+                <h2>FUTURE <br> PROGRAMS</h2>
+                <hr>
+                <p>*Bachelor of Public Administration (BPA)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- This is the footer section of the HTML file -->
+    <footer>
+
+        <!-- Objective Section -->
+        <div class="footer">
+            <div class="objective">
+                <h2>Objectives</h2>
+                <hr>
+                <ul>
+                    <li>To contribute a dynamic and harmonious relationship to the global community.</li><br>
+                    <li>To effectively provide the job market with ethical professionals.</li><br>
+                    <li>To pursue research activities supportive of the stakeholders's needs and community development.</li><br>
+                    <li>To guarantee an equitable access to learning adaptive to the demands of industry.</li><br>
+                </ul>
+            </div>
+
+            <!-- Accreditation Section -->
+            <div class="accreditation">
+                <h2>Accreditation</h2>
+                <hr>
+                <img src="../../assets/images/alcucoa.png" alt="">
+                <img src="../../assets/images/iso.png" alt="">
+                <img src="../../assets/images/unifast.png" alt="">
+                <img src="../../assets/images/ched.png" alt="">
+            </div>
+
+            <!-- Contact Us Section -->
+            <div class="contactus">
+                <h2>Contact Us</h2>
+                <hr>
+                <p>Do you have a question, comment or news tip to pass along to University? You may email or contact us from any details below.</p>
+                <br>
+                <a href="https://web.facebook.com/plmunofficial" target="_blank" rel="noopener noreferrer" style="color:white;">
+                    <i class="fab fa-facebook"></i>
+                    &nbsp;Pamantasan ng Lungsod ng Muntinlupa
+                </a>
+                <br>
+                <br>
+                <a href="mailto:plmuncomm@plmun.edu.ph" style="color:white;">
+                    <i class="fas fa-envelope"></i>
+                    &nbsp;plmuncomm@plmun.edu.ph
+                </a>
+                <br>
+                <br>
+                <a href="tel:+63288933368" style="color:white;">
+                    <i class="fas fa-phone"></i>
+                    &nbsp;(+63) 2-8893-3368 local 250
+                </a>
+                <br>
+                <br>
+                <a href="http://www.plmun.edu.ph/" style="color:white;">
+                    <i class="fas fa-globe"></i>
+                    &nbsp;plmun.edu.ph
+                </a>
+            </div>
+        </div>
+
+        <!-- Copyright sections with two links for terms & condition and privacy policy -->
+        <div class="containerone">
+
+            <!-- Terms & condition -->
+            <div class="TC">
+                <a href="../terms_condition.html">
+                    <p>Terms & Conditions</p>
+                </a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="copyright">
+                <p>
+                    <i class="fas fa-copyright"></i>
+                    &nbsp;Copyright 2023 BSIT - 1A PLMUN. All rights reserved.
+                </p>
+            </div>
+
+            <!-- Privacy Policy -->
+            <div class="PP">
+                <a href="../privacypolicy.html">
+                    <p>Privacy Policy</p>
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="../../assets/js/auth-session.js"></script>
+    <script src="../../assets/js/dept-web.js"></script>
+    <script src="../../assets/js/department-ui.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
